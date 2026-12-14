@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>◯◯畳店（仮）｜畳の表替え・裏返し・新畳｜大阪市内</title>
+<meta name="description" content="ご提案用のトップページ試作。名称・連絡先・写真・料金はすべて仮です。">
+<style>
+:root{--ink:#22261f;--ink-2:#5a5f53;--green:#3f5a2e;--green-d:#2b3f1f;--igusa:#9fae6a;--igusa-l:#eef1e0;--washi:#faf8f2;--line:#e3dfd2;--accent:#b5462e;--radius:12px;--max:1100px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;color:var(--ink);background:var(--washi);line-height:1.9;font-size:17px}
+.sans,.btn,.nav ul a,.tag,.eyebrow,label,input,textarea,select,.demo-bar,footer{font-family:"Hiragino Sans","Noto Sans JP",system-ui,sans-serif}
+a{color:inherit}
+h1,h2,h3{line-height:1.4;margin:0 0 .5em;font-weight:700}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
+section{padding:76px 0}
+.eyebrow{display:inline-block;font-size:12px;letter-spacing:.3em;font-weight:700;color:var(--green);margin-bottom:10px}
+.eyebrow:before{content:"";display:inline-block;width:22px;height:2px;background:var(--green);vertical-align:middle;margin-right:10px}
+h2{font-size:clamp(24px,3.4vw,36px)}
+.lead{color:var(--ink-2);max-width:720px;margin:0 0 34px}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:16px 28px;border-radius:8px;font-weight:700;text-decoration:none;min-height:56px;background:var(--accent);color:#fff;border:2px solid var(--accent)}
+.btn.ghost{background:rgba(255,255,255,.9);color:var(--green-d);border-color:#fff}
+.demo-bar{background:#fff4d8;color:#6b5200;font-size:13px;text-align:center;padding:8px 12px}
+header{position:sticky;top:0;z-index:50;background:rgba(250,248,242,.96);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:66px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;text-decoration:none;font-size:19px;letter-spacing:.08em}
+.logo i{width:30px;height:30px;border-radius:4px;background:repeating-linear-gradient(90deg,var(--igusa) 0 3px,#b9c585 3px 6px);border:3px solid var(--green-d);display:block}
+.nav ul{display:none;list-style:none;margin:0;padding:0;gap:24px}.nav ul a{text-decoration:none;font-size:14px;font-weight:600}
+.hero{position:relative;overflow:hidden;color:#fff;background:linear-gradient(120deg,rgba(43,63,31,.92),rgba(63,90,46,.78)),repeating-linear-gradient(90deg,#8f9e5c 0 4px,#a3b16f 4px 8px);padding:80px 0 88px}
+.hero:after{content:"";position:absolute;left:0;right:0;bottom:0;height:14px;background:repeating-linear-gradient(90deg,#1f2c16 0 40px,#c9a64a 40px 44px)}
+.hero h1{font-size:clamp(30px,5.2vw,56px);letter-spacing:.06em}
+.hero p{color:#e9eddc;max-width:620px}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.badges{display:flex;flex-wrap:wrap;gap:10px;margin-top:34px}
+.badges span{border:1px solid rgba(255,255,255,.5);border-radius:999px;padding:6px 16px;font-size:14px}
+.grid{display:grid;gap:18px}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:28px}
+.card h3{font-size:21px}.card p{color:var(--ink-2);font-size:15px;margin:0}
+.tag{font-size:12px;font-weight:700;color:var(--green);letter-spacing:.14em}
+.menu .card{position:relative;padding-top:34px}
+.menu .card:before{content:"";position:absolute;top:0;left:0;right:0;height:8px;border-radius:12px 12px 0 0;background:repeating-linear-gradient(90deg,var(--igusa) 0 3px,#b9c585 3px 6px)}
+.when{font-size:14px;color:var(--green-d);background:var(--igusa-l);border-radius:6px;padding:6px 10px;margin-top:14px;display:inline-block}
+.check{background:var(--igusa-l)}
+.check ul{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.check li{background:#fff;border-radius:10px;padding:14px 18px 14px 48px;position:relative}
+.check li:before{content:"";position:absolute;left:18px;top:19px;width:16px;height:16px;border:2px solid var(--green);border-radius:3px}
+.num{font-size:42px;color:var(--igusa);line-height:1;font-weight:700}
+.works .ph{aspect-ratio:4/3;border-radius:10px;display:flex;align-items:flex-end;padding:14px;color:#fff;font-size:14px;font-weight:600}
+.ph1{background:linear-gradient(150deg,#7e8d4c,#4a5a2c)}.ph2{background:linear-gradient(150deg,#c9a64a,#7d6420)}.ph3{background:linear-gradient(150deg,#5f6e48,#2b3f1f)}.ph4{background:linear-gradient(150deg,#a8794f,#5e4127)}
+.flow ol{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.flow li{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;display:flex;gap:16px;align-items:flex-start}
+.flow li b{flex:0 0 40px;height:40px;border-radius:50%;background:var(--green);color:#fff;display:flex;align-items:center;justify-content:center;font-family:system-ui}
+.flow li span{color:var(--ink-2);font-size:15px;display:block}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:10px;padding:16px 20px;margin-bottom:10px}
+.faq summary{font-weight:700;cursor:pointer}.faq p{color:var(--ink-2);margin:10px 0 0}
+.info dl{display:grid;grid-template-columns:7em 1fr;gap:8px 12px;margin:0}.info dt{font-weight:700}.info dd{margin:0;color:var(--ink-2)}
+.map{min-height:240px;border-radius:12px;background:repeating-linear-gradient(0deg,#e6e2d6 0 1px,transparent 1px 34px),repeating-linear-gradient(90deg,#e6e2d6 0 1px,#f2efe6 1px 34px);display:flex;align-items:center;justify-content:center;color:var(--ink-2);font-size:14px}
+.contact{background:var(--green-d);color:#fff}.contact .lead{color:#dfe5cf}
+.form{background:#fff;color:var(--ink);border-radius:var(--radius);padding:26px 22px;max-width:640px}
+.form label{display:block;font-weight:700;font-size:15px;margin:14px 0 6px}
+.form input,.form textarea,.form select{width:100%;padding:14px;border:1px solid #cfcabd;border-radius:8px;font-size:16px;background:#fff}
+footer{background:#1a2412;color:#b9bfa8;font-size:13px;padding:30px 0 100px;text-align:center}
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:60;padding:10px 12px;background:rgba(26,36,18,.96)}.sticky .btn{width:100%}
+@media(min-width:820px){.nav ul{display:flex}.g3{grid-template-columns:repeat(3,1fr)}.g2{grid-template-columns:repeat(2,1fr)}.g4{grid-template-columns:repeat(4,1fr)}.sticky{display:none}footer{padding-bottom:30px}.contact .wrap{display:grid;grid-template-columns:1fr 1.2fr;gap:40px;align-items:start}}
+</style>
+</head>
+<body>
+<div class="demo-bar">【試作】公開情報だけで作ったトップページの見本です。名称・連絡先・写真・料金はすべて仮です。</div>
+<header><div class="wrap nav"><a class="logo" href="#top"><i></i>◯◯畳店（仮）</a><ul><li><a href="#menu">張替えの種類</a></li><li><a href="#check">替えどき</a></li><li><a href="#works">施工事例</a></li><li><a href="#flow">ご依頼の流れ</a></li><li><a href="#company">店舗案内</a></li><li><a href="#contact">お問い合わせ</a></li></ul></div></header>
+<main id="top">
+<section class="hero"><div class="wrap">
+<span class="eyebrow" style="color:#e9eddc">TATAMI CRAFTSMAN</span>
+<h1>い草の香りを、<br>もう一度お部屋に。</h1>
+<p>三代続く町の畳屋が、表替え・裏返し・新畳まで一枚ずつ手で仕上げます。見えない芯まで丁寧に、長く気持ちよく使える畳を。大阪市内から近隣エリアまでうかがいます。</p>
+<div class="cta"><a class="btn" href="#contact">無料で見積もりを相談</a><a class="btn ghost" href="#menu">張替えの種類を見る</a></div>
+<div class="badges sans"><span>お見積もり無料</span><span>1枚から対応</span><span>引き取り・納品お任せ</span></div>
+</div></section>
+
+<section id="menu" class="menu"><div class="wrap">
+<span class="eyebrow">MENU</span><h2>畳張替えの種類</h2>
+<p class="lead">畳の傷み具合と、あと何年使いたいかで選び方が変わります。迷ったら現物を見てご提案します。</p>
+<div class="grid g3">
+<div class="card"><span class="tag">URAGAESHI</span><h3>裏返し</h3><p>今の畳表を裏返して、きれいな面を表にします。日焼けが気になり始めた頃に。費用を抑えたい方向け。</p><span class="when sans">目安：新調・表替えから2〜3年</span></div>
+<div class="card"><span class="tag">OMOTEGAE</span><h3>表替え</h3><p>土台の畳床はそのままに、表面のゴザと縁を新しく張り替えます。い草の香りと色がよみがえります。</p><span class="when sans">目安：裏返しから2〜3年</span></div>
+<div class="card"><span class="tag">SHINDATAMI</span><h3>新畳</h3><p>畳床から丸ごと新しくします。踏むと沈む・凹む、ダニやカビが気になるときはこちら。</p><span class="when sans">目安：10〜15年</span></div>
+</div></div></section>
+
+<section id="check" class="check"><div class="wrap">
+<span class="eyebrow">CHECK</span><h2>こんな畳は、替えどきのサインです</h2>
+<div class="grid g2" style="margin-top:24px">
+<ul class="sans"><li>色が茶色く日焼けしている</li><li>表面がささくれて靴下に付く</li><li>縁（へり）がほつれている</li></ul>
+<ul class="sans"><li>歩くとふかふか沈む場所がある</li><li>畳と畳のすき間が目立つ</li><li>引っ越し・法事・お正月の前にきれいにしたい</li></ul>
+</div></div></section>
+
+<section id="strength"><div class="wrap">
+<span class="eyebrow">STRENGTH</span><h2>町の畳屋だからできること</h2>
+<div class="grid g3" style="margin-top:28px">
+<div class="card"><div class="num">01</div><h3>職人が一枚ずつ手仕上げ</h3><p>寸法を測り、部屋のゆがみに合わせて一枚ずつ仕上げます。すき間の少ない、収まりのよい畳に。</p></div>
+<div class="card"><div class="num">02</div><h3>予算に合わせた材料選び</h3><p>国産い草から和紙・樹脂の畳表まで。ペットや小さなお子さまがいるご家庭にも合う素材をご提案します。</p></div>
+<div class="card"><div class="num">03</div><h3>張替え後も近くで相談</h3><p>地元で長く続けている店だから、次の替えどきや小さな補修もお気軽に声をかけてください。</p></div>
+</div></div></section>
+
+<section id="works" class="works" style="background:#fff"><div class="wrap">
+<span class="eyebrow">WORKS</span><h2>施工事例</h2>
+<p class="lead">本制作では、実際のビフォー・アフター写真とお客様の声を1件ずつ掲載します。</p>
+<div class="grid g4">
+<div class="ph ph1">和室6畳の表替え（例）</div><div class="ph ph2">縁なし琉球畳（例）</div><div class="ph ph3">寺院・集会所の新畳（例）</div><div class="ph ph4">賃貸退去時の裏返し（例）</div>
+</div></div></section>
+
+<section id="flow" class="flow"><div class="wrap">
+<span class="eyebrow">FLOW</span><h2>ご依頼の流れ</h2>
+<ol style="margin-top:24px">
+<li><b>1</b><div><strong>お問い合わせ</strong><span>フォームかお電話で。畳の枚数とお困りごとをお知らせください。</span></div></li>
+<li><b>2</b><div><strong>下見・お見積もり（無料）</strong><span>畳の状態を見て、裏返し・表替え・新畳のどれが合うかご提案します。</span></div></li>
+<li><b>3</b><div><strong>畳の引き取り</strong><span>朝にお預かりして、その日のうちにお戻しできる場合もあります。</span></div></li>
+<li><b>4</b><div><strong>工房で張替え</strong><span>職人が一枚ずつ丁寧に仕上げます。</span></div></li>
+<li><b>5</b><div><strong>納品・敷き込み</strong><span>元どおりに敷き込んで完了。家具の移動もご相談ください。</span></div></li>
+</ol></div></section>
+
+<section class="faq" style="background:#fff"><div class="wrap">
+<span class="eyebrow">FAQ</span><h2>よくあるご質問</h2>
+<details open><summary>1枚だけでも頼めますか？</summary><p>はい。1枚からうかがいます。</p></details>
+<details><summary>その日のうちに終わりますか？</summary><p>枚数と内容によりますが、表替え・裏返しは当日お戻しできることが多いです。</p></details>
+<details><summary>家具はどうすればいいですか？</summary><p>軽いものは事前に移していただけると助かります。大きな家具はご相談ください。</p></details>
+</div></section>
+
+<section id="company" class="info"><div class="wrap">
+<span class="eyebrow">SHOP</span><h2>店舗案内</h2>
+<div class="grid g2" style="margin-top:24px">
+<div class="card sans"><dl><dt>店名</dt><dd>◯◯畳店（仮）</dd><dt>所在地</dt><dd>大阪市内（仮）</dd><dt>電話</dt><dd>06-0000-0000（仮）</dd><dt>営業内容</dt><dd>畳の裏返し・表替え・新畳</dd><dt>対応エリア</dt><dd>大阪府・神戸市内・奈良市内（一部地域を除く）</dd></dl></div>
+<div class="map sans">地図（本制作で埋め込み）</div>
+</div></div></section>
+
+<section id="contact" class="contact"><div class="wrap">
+<div><span class="eyebrow" style="color:#dfe5cf">CONTACT</span><h2 style="color:#fff">お見積もり・ご相談</h2><p class="lead">「うちの畳は替えどき？」だけでもお気軽に。お急ぎの方はお電話（06-0000-0000・仮）でも承ります。</p></div>
+<form class="form" onsubmit="event.preventDefault();alert('試作ページのため送信はできません。');">
+<label>お名前</label><input type="text">
+<label>電話番号</label><input type="tel">
+<label>メールアドレス</label><input type="email">
+<label>ご希望の内容</label><select><option>裏返し</option><option>表替え</option><option>新畳</option><option>まだ分からない・見てほしい</option></select>
+<label>畳の枚数・ご相談内容</label><textarea rows="4"></textarea>
+<button class="btn" type="submit" style="width:100%;margin-top:18px">送信する</button></form>
+</div></section>
+</main>
+<footer><div class="wrap">◯◯畳店（仮）｜このページはご提案用の試作です。実在の企業・人物とは関係ありません。</div></footer>
+<div class="sticky"><a class="btn" href="#contact">無料で見積もりを相談</a></div>
+</body>
+</html>
